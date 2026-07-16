@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wisata Labuan Bajo - Dashboard</title>
+    <link rel="stylesheet" href="src/assets/css/output.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  </head>
+  <body class="bg-gray-100 pt-16">
+    <div id="home">
+      <header
+        class="bg-gray-200 drop-shadow-md fixed top-0 left-0 right-0 z-50"
+      >
+        <div
+          class="container mx-auto px-4 py-4 flex justify-between items-center animate__animated animate__slideInDown"
+        >
+          <h1 class="text-3xl font-bold text-gray-800">Wisata Labuan Bajo</h1>
+          <nav>
+            <div class="flex space-x-4">
+              <div>
+                <a
+                  href="#home"
+                  class="text-gray-800 hover:text-blue-800 font-semibold"
+                  >Dashboard</a
+                >
+              </div>
+              <div>
+                <a href="#aboutus" class="text-gray-800 hover:text-blue-800"
+                  >About</a
+                >
+              </div>
+              <div>
+                <a href="#footer" class="text-gray-800 hover:text-blue-800"
+                  >Contact</a
+                >
+              </div>
+              <div>
+                <a
+                  href="./index.html"
+                  class="text-red-600 hover:text-red-800 font-semibold"
+                  >Logout</a
+                >
+              </div>
+            </div>
+          </nav>
+        </div>
+      </header>
+
+      <section
+        class="bg-cover bg-center h-screen"
+        style="background-image: url(&quot;src/assets/img/vila.jpg&quot;)"
+      >
+        <div
+          class="container mx-auto px-4 h-full flex items-center"
+          data-aos="fade-up"
+        >
+          <div
+            class="text-white bg-black bg-opacity-40 p-6 rounded-lg max-w-2xl"
+          >
+            <h2 class="text-4xl font-bold mb-4">
+              Explore the Beauty of Labuan Bajo
+            </h2>
+            <p class="text-lg mb-6">
+              Labuan Bajo adalah sebuah kota kecil yang terletak di ujung barat
+              Pulau Flores, Indonesia. Kota ini merupakan bagian dari Kabupaten
+              Manggarai Barat di Provinsi Nusa Tenggara Timur.
+            </p>
+            <a
+              href="./labuanbajopt2.html#listtour"
+              class="text-white bg-blue-600 hover:bg-green-500 px-6 py-3 rounded font-semibold transition duration-300"
+              >Explore</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <div class="container mx-auto px-4" data-aos="fade-up">
+        <div class="text-justify text-xl mb-6 py-14 leading-relaxed">
+          Selamat datang di
+          <span class="font-semibold">Wisata Labuan Bajo</span>, surga
+          tersembunyi di ujung barat Pulau Flores! Rencanakan perjalanan Anda
+          sekarang dan buat kenangan yang tak terlupakan bersama kami.
+        </div>
+      </div>
+
+      <div class="container mx-auto p-4">
+        <div class="flex justify-center space-x-2" data-aos="flip-right">
+          <div class="w-1/3">
+            <img
+              class="w-full h-64 object-cover rounded shadow"
+              src="src/assets/img/labuanview.jpg"
+              alt="labuan bajo view"
+            />
+          </div>
+          <div class="w-1/3">
+            <img
+              class="w-full h-64 object-cover rounded shadow"
+              src="src/assets/img/vila.jpg"
+              alt="vila view"
+            />
+          </div>
+          <div class="w-1/3">
+            <img
+              class="w-full h-64 object-cover rounded shadow"
+              src="src/assets/img/labuanview2.jpg"
+              alt="labuan bajo view"
+            />
+          </div>
+        </div>
+      </div>
+
+      <div id="aboutus" class="container mx-auto px-4" data-aos="fade-up">
+        <div class="text-4xl font-bold pt-8">About us!</div>
+        <div class="text-justify text-xl mb-6 py-2 leading-relaxed">
+          Kami adalah tim profesional yang menyediakan informasi komprehensif
+          dan layanan wisata berkualitas di Labuan Bajo.
+        </div>
+      </div>
+
+      <section
+        class="container mx-auto px-4 flex flex-col md:flex-row justify-center items-stretch gap-6 py-24"
+      >
+        <div
+          class="flex-1 bg-white p-6 rounded-lg shadow-md flex flex-col items-center text-center"
+        >
+          <img
+            src="src/assets/img/konsultasi.jpg"
+            alt="Konsultasi"
+            class="h-24 w-24 object-contain mb-4 animate__animated animate__tada animate__infinite animate__slow"
+          />
+          <h3 class="font-bold text-lg mb-2" data-aos="fade-up">
+            Konsultasi Lokasi
+          </h3>
+          <p class="text-gray-600 text-sm" data-aos="fade-up">
+            Kalian bisa tanyakan apa saja ke tim kami tentang rencana wisata
+            Anda.
+          </p>
+        </div>
+        <div
+          class="flex-1 bg-white p-6 rounded-lg shadow-md flex flex-col items-center text-center"
+        >
+          <img
+            src="src/assets/img/lokasi.jpg"
+            alt="Lokasi"
+            class="h-24 w-24 object-contain mb-4 animate__animated animate__tada animate__infinite animate__slow"
+          />
+          <h3 class="font-bold text-lg mb-2" data-aos="fade-up">
+            Memahami Lokasi
+          </h3>
+          <p class="text-gray-600 text-sm" data-aos="fade-up">
+            Tim kami membawa Anda menyaksikan sisi terbaik dari destinasi
+            tujuan.
+          </p>
+        </div>
+        <div
+          class="flex-1 bg-white p-6 rounded-lg shadow-md flex flex-col items-center text-center"
+        >
+          <img
+            src="src/assets/img/fasilitas.jpg"
+            alt="Fasilitas"
+            class="h-24 w-24 object-contain mb-4 animate__animated animate__tada animate__infinite animate__slow"
+          />
+          <h3 class="font-bold text-lg mb-2" data-aos="fade-up">Fasilitas</h3>
+          <p class="text-gray-600 text-sm" data-aos="fade-up">
+            Kami menawarkan fasilitas lengkap sesuai dengan kebutuhan perjalanan
+            Anda.
+          </p>
+        </div>
+      </section>
+
+      <footer class="bg-gray-800 text-white shadow-md mt-10 pt-10">
+        <div id="footer">
+          <div
+            class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-8 mb-8"
+          >
+            <div>
+              <h4 class="font-bold text-lg mb-3">Contact Person :</h4>
+              <p class="text-gray-400">E-mail : pantasyuventinus@gmail.com</p>
+            </div>
+            <div>
+              <h4 class="font-bold text-lg mb-3">Jam Operasional :</h4>
+              <p class="text-gray-400">Senin - Jumat : 08.00 - 15.00</p>
+            </div>
+            <div>
+              <h4 class="font-bold text-lg mb-3">Layanan Kami :</h4>
+              <p class="text-gray-400">Kebijakan Privasi</p>
+            </div>
+          </div>
+          <div class="bg-gray-900 py-4 text-center text-sm text-gray-500">
+            <p>&copy; 2026 Wisata Labuan Bajo. All rights reserved.</p>
+          </div>
+        </div>
+      </footer>
+    </div>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+  </body>
+</html>

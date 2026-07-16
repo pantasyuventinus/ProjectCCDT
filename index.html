@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login - Wisata Labuan Bajo</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
+  </head>
+  <body
+    class="bg-cover bg-center h-screen flex items-center justify-center font-sans"
+    style="
+      background-image:
+        linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+        url(&quot;./src/assets/img/vila.jpg&quot;);
+    "
+  >
+    <div class="w-full max-w-md mx-4 animate__animated animate__zoomIn">
+      <div
+        class="bg-white bg-opacity-95 backdrop-filter backdrop-blur-sm shadow-2xl rounded-2xl p-8"
+      >
+        <div class="text-center mb-8">
+          <h2 class="text-3xl font-bold text-gray-800 tracking-wide">
+            Wisata Labuan Bajo
+          </h2>
+          <p class="text-gray-500 mt-2 text-sm">
+            Silakan login untuk menjelajahi keindahan Flores
+          </p>
+        </div>
+
+        <form action="./dashboard.html" method="GET" class="space-y-5">
+          <div>
+            <label
+              for="username"
+              class="block text-xs font-bold uppercase tracking-wider text-gray-600 mb-2"
+              >Username / Email</label
+            >
+            <input
+              type="text"
+              id="username"
+              name="username"
+              placeholder="Masukkan username Anda"
+              class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition duration-200 text-sm"
+              required
+            />
+          </div>
+
+          <div>
+            <label
+              for="password"
+              class="block text-xs font-bold uppercase tracking-wider text-gray-600 mb-2"
+              >Password</label
+            >
+            <input
+              type="password"
+              id="password"
+              name="password"
+              placeholder="Masukkan password Anda"
+              class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition duration-200 text-sm"
+              required
+            />
+          </div>
+
+          <div
+            class="flex items-center justify-between text-xs text-gray-600 pt-1"
+          >
+            <label class="flex items-center space-x-2 cursor-pointer">
+              <input
+                type="checkbox"
+                class="rounded text-blue-600 focus:ring-blue-500"
+              />
+              <span>Ingat Saya</span>
+            </label>
+            <a href="#" class="text-blue-600 hover:underline">Lupa Password?</a>
+          </div>
+
+          <div class="pt-2">
+            <button
+              type="submit"
+              class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-4 rounded-xl shadow-lg transition duration-300 transform hover:-translate-y-0.5 tracking-wide text-sm"
+            >
+              Masuk
+            </button>
+          </div>
+        </form>
+
+        <div
+          class="mt-8 text-center text-xs text-gray-500 border-t border-gray-100 pt-5"
+        >
+          <p>
+            Belum punya akun?
+            <a href="#" class="text-blue-600 font-semibold hover:underline"
+              >Daftar sekarang</a
+            >
+          </p>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

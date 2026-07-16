@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>List Tour - Part 2</title>
+    <link rel="stylesheet" href="src/assets/css/output.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  </head>
+  <body class="bg-gray-100 pt-16">
+    <header class="bg-gray-200 drop-shadow-md fixed top-0 left-0 right-0 z-50">
+      <div
+        class="container mx-auto px-4 py-4 flex justify-between items-center animate__animated animate__slideInDown"
+      >
+        <h1 class="text-3xl font-bold text-gray-800">Wisata Labuan Bajo</h1>
+        <nav>
+          <div class="flex space-x-4">
+            <div>
+              <a
+                href="./dashboard.html"
+                class="text-gray-800 hover:text-blue-800"
+                >Dashboard</a
+              >
+            </div>
+            <div>
+              <a
+                href="./dashboard.html#aboutus"
+                class="text-gray-800 hover:text-blue-800"
+                >About</a
+              >
+            </div>
+            <div>
+              <a href="#footer" class="text-gray-800 hover:text-blue-800"
+                >Contact</a
+              >
+            </div>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <section id="listtournext" class="container mx-auto px-4 py-10">
+      <h2 class="text-3xl font-semibold mb-6 text-center pt-14">
+        List Labuan Bajo Tours (Page 2)
+      </h2>
+      <div class="listtournext">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div
+            class="bg-white shadow-md rounded-lg overflow-hidden flex flex-col justify-between"
+            data-aos="zoom-in"
+          >
+            <img
+              src="src/assets/img/pulaurinca.jpg"
+              alt="Rinca Island"
+              class="w-full h-48 object-cover"
+            />
+            <div class="p-6 flex-1">
+              <h3 class="text-xl font-semibold mb-2">Rinca Island</h3>
+              <p class="text-gray-600 text-sm">
+                Menawarkan sensasi melihat komodo di habitat yang lebih gersang
+                dan liar.
+              </p>
+            </div>
+          </div>
+          <div
+            class="bg-white shadow-md rounded-lg overflow-hidden flex flex-col justify-between"
+            data-aos="zoom-in"
+          >
+            <img
+              src="src/assets/img/pulaukanawa.jpg"
+              alt="Kanawa Island"
+              class="w-full h-48 object-cover"
+            />
+            <div class="p-6 flex-1">
+              <h3 class="text-xl font-semibold mb-2">Kanawa Island</h3>
+              <p class="text-gray-600 text-sm">
+                Terkenal dengan dermaga kayunya yang dikelilingi ribuan ikan
+                jernih.
+              </p>
+            </div>
+          </div>
+          <div
+            class="bg-white shadow-md rounded-lg overflow-hidden flex flex-col justify-between"
+            data-aos="zoom-in"
+          >
+            <img
+              src="src/assets/img/pulauseraya.jpg"
+              alt="Seraya Island"
+              class="w-full h-48 object-cover"
+            />
+            <div class="p-6 flex-1">
+              <h3 class="text-xl font-semibold mb-2">Seraya Island</h3>
+              <p class="text-gray-600 text-sm">
+                Pulau sepi berpasir putih halus yang sangat pas untuk
+                menenangkan pikiran.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="my-8 flex justify-center gap-4">
+      <a
+        href="./labuanbajopt2.html#listtour"
+        class="text-white bg-blue-600 hover:bg-green-500 px-6 py-3 rounded font-semibold text-center w-40 transition duration-300"
+        >Previous Page</a
+      >
+      <a
+        href="./dashboard.html"
+        class="text-blue-600 border border-blue-600 hover:bg-gray-200 px-6 py-3 rounded font-semibold text-center w-40"
+        >Back to Dashboard</a
+      >
+    </div>
+
+    <footer class="bg-gray-800 text-white shadow-md mt-10 pt-8">
+      <div id="footer">
+        <div class="bg-gray-900 py-4 text-center text-sm text-gray-500">
+          <p>&copy; 2026 Wisata Labuan Bajo. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+  </body>
+</html>
